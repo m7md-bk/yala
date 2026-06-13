@@ -1,0 +1,29 @@
+```
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.pyc
+__pycache__/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
