@@ -2,31 +2,28 @@
 # Dependencies
 node_modules/
 
-# Environment variables
+# Environment
 .env
 .env.local
 .env.*
 
-# Build outputs
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
 dist/
 build/
-target/
-
-# Logs
-*.log
+*.o
+*.obj
+*.pyc
+__pycache__/
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
 ```
